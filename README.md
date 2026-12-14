@@ -1,2 +1,3 @@
-# motionsites-selmaren-demo
-Standalone Selmaren motion design demo
+# SELMAREN
+
+架空ブランドのコンセプトサイトです。購入・注文はできません。
